@@ -1,0 +1,9 @@
+# Requisitos principales para Jarvis
+vosk
+pyttsx3
+psutil
+pywin32
+pyautogui
+requests
+sounddevice
+python-dotenv
